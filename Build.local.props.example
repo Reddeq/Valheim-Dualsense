@@ -1,0 +1,9 @@
+<Project>
+  <!-- Copy to Build.local.props (git-ignored) and adjust to the local machine. -->
+  <PropertyGroup>
+    <ValheimManagedPath>C:/Program Files (x86)/Steam/steamapps/common/Valheim/valheim_Data/Managed</ValheimManagedPath>
+    <BepInExPath>C:/Path/To/Valheim/BepInEx</BepInExPath>
+    <!-- Optional: deploy the built DLL into a local test profile after build. -->
+    <TestProfilePluginPath>C:/Path/To/Valheim/BepInEx/plugins/Reddeq-Dualsense/Dualsense</TestProfilePluginPath>
+  </PropertyGroup>
+</Project>
